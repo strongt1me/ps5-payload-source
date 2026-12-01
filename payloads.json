@@ -18,12 +18,12 @@
       "id": "usb-formatierer",
       "name": "USB Formatter",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.73/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf",
       "description": "Format USB sticks and drives directly on the PS5 (exFAT with 64 KB, ideal for ShadowMountPlus, and all common file systems). Web interface with authenticity and speed tests, image backup and game management.",
-      "version": "v2.6.73",
-      "last_update": "2026-11-30",
+      "version": "v2.6.74",
+      "last_update": "2026-12-01",
       "category": "Utilities & Tools",
-      "checksum": "b5e44a7816f6e1486996f177f09a7b548e8f3c65a62a05d00d1c1bb5df1eb8ae",
+      "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
       "author": "strongt1me",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-usb-formatierer/main/README.md",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases"
@@ -34,10 +34,10 @@
       "filename": "ps5medicui.elf",
       "url": "https://raw.githubusercontent.com/strongt1me/ps5-medic-ui-tool/main/payload-manager/ps5medicui.elf",
       "description": "Full-screen app: checks the live state of the homebrew setup (firmware, HEN, kstuff, ShadowMount+, payloads, files, configs), explains errors in plain language and repairs safely with backup and undo. Note: for the DualSense controller start it via websrv (big app loader); as a plain payload it can only be used without a controller.",
-      "version": "0.6.1",
-      "last_update": "2026-11-29",
+      "version": "0.6.2",
+      "last_update": "2026-12-01",
       "category": "Utilities & Tools",
-      "checksum": "073e5aff1469dbbfef3a97e17fbda1574abb2f7e061485e4c278b5aab1901976",
+      "checksum": "61ee81aab847c033c0c528e3c7a02583a40133e7726d7a4ee5329e6d58a1a641",
       "author": "strongt1me"
     },
     {
@@ -46,10 +46,10 @@
       "filename": "ps5medic.elf",
       "url": "https://raw.githubusercontent.com/strongt1me/ps5-medic-ui-tool/main/payload-manager/ps5medic.elf",
       "description": "Small diagnostic payload without a user interface: writes the report to /data/ps5medic/last_check.txt and stores a snapshot in /data/ps5medic/snapshots/.",
-      "version": "0.6.1",
-      "last_update": "2026-11-29",
+      "version": "0.6.2",
+      "last_update": "2026-12-01",
       "category": "Utilities & Tools",
-      "checksum": "8f127f79ba17476ba423301605d64ab746e570066b81bb01a0b86578401df75a",
+      "checksum": "9c8a1465472c63e30b00789b9b0e2c48352d90d6c4708e063272dddc7b6f8667",
       "author": "strongt1me"
     }
   ]
