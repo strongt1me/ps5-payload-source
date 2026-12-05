@@ -19,6 +19,7 @@ https://raw.githubusercontent.com/strongt1me/ps5-payload-source/main/payloads.js
 | PS5 Cooling & System Center – Pro | [ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro) |
 | USB Formatter | [ps5-usb-formatierer](https://github.com/strongt1me/ps5-usb-formatierer) |
 | PS5 Medic + PS5 Medic Diagnose | [ps5-medic-ui-tool](https://github.com/strongt1me/ps5-medic-ui-tool) |
+| PS5 Theme Studio | [PS5-Theme-Studio](https://github.com/strongt1me/PS5-Theme-Studio) |
 
 ## Automatic updates
 

@@ -22,6 +22,8 @@ MANIFESTS = [
      "usb-formatierer"),
     ("https://raw.githubusercontent.com/strongt1me/ps5-medic-ui-tool/main/payload-manager/ps5-medic.json",
      "ps5medic"),
+    ("https://raw.githubusercontent.com/strongt1me/PS5-Theme-Studio/main/payload-manager/ps5-theme-studio.json",
+     "ps5-theme-studio"),
 ]
 
 ORDER = ["id", "name", "filename", "url", "description", "version", "last_update",
