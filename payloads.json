@@ -4,13 +4,13 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "PS5 Cooling & System Center - Pro",
-      "filename": "PS5_Cooling_System_Center_v2.16.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
       "description": "Fan control, temperatures, game tools and web UI for your PS5 (opens in the browser on port 8086)",
-      "version": "v2.16.0",
+      "version": "v2.17.0",
       "last_update": "2026-12-23",
       "category": "Utilities & Tools",
-      "checksum": "cca44c702dcf94423e9c4f6e4c3b6362f609ab67e6210189c31568713dcdb139",
+      "checksum": "ad13f2d4509784f220ea9afc10851d94d51a123de0fb0db0f372824ad7173038",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases"
     },
@@ -34,10 +34,10 @@
       "filename": "ps5medic-launcher.elf",
       "url": "https://raw.githubusercontent.com/strongt1me/ps5-medic-ui-tool/main/payload-manager/ps5medic-launcher.elf",
       "description": "Full-screen app: checks the live state of the homebrew setup (firmware, HEN, kstuff, ShadowMount+, payloads, files, configs), explains errors in plain language and repairs safely with backup and undo. This payload installs the app: it creates the folder FAKE42007 under /data/homebrew, ShadowMount+ then adds the tile; start PS5 Medic from there.",
-      "version": "0.6.5",
-      "last_update": "2026-12-18",
+      "version": "0.7.0",
+      "last_update": "2026-12-23",
       "category": "Utilities & Tools",
-      "checksum": "26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c",
+      "checksum": "90ec4fa4d91fe1ac7b29949620a58f3def0d80af558c8fda13cdaceed5a240cf",
       "author": "strongt1me"
     },
     {
@@ -46,10 +46,10 @@
       "filename": "ps5medic.elf",
       "url": "https://raw.githubusercontent.com/strongt1me/ps5-medic-ui-tool/main/payload-manager/ps5medic.elf",
       "description": "Small diagnostic payload without a user interface: writes the report to /data/ps5medic/last_check.txt and stores a snapshot in /data/ps5medic/snapshots/.",
-      "version": "0.6.5",
-      "last_update": "2026-12-18",
+      "version": "0.7.0",
+      "last_update": "2026-12-23",
       "category": "Utilities & Tools",
-      "checksum": "eeb542bc58d83cef02682ba35ee5c9db630aabff9931b12ebb4b08151dceb8dd",
+      "checksum": "7f5c4b30688778524b8ef69ab8e00703894e871ff6022408f21f991053950341",
       "author": "strongt1me"
     },
     {
