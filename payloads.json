@@ -4,13 +4,13 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "PS5 Cooling & System Center - Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.5.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
       "description": "Fan control, temperatures, game tools and web UI for your PS5 (opens in the browser on port 8086)",
-      "version": "v2.17.4",
-      "last_update": "2026-12-25",
+      "version": "v2.17.5",
+      "last_update": "2026-12-26",
       "category": "Utilities & Tools",
-      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
+      "checksum": "b0013cf1623edf717b60ceda86843268a5b570c2a84f39d088d08663c76d46af",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases"
     },
